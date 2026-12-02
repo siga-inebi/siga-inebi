@@ -98,7 +98,7 @@ jobs:
         working-directory: backend
         run: pip install -r requirements/dev.txt
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         if: ${{ !github.event.repository.private && env.RUN_ANALYSIS == 'true' && matrix.language == 'javascript' }}
         with:
           node-version: "22"
